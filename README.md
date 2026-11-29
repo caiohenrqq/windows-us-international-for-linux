@@ -1,6 +1,17 @@
+<div align="center">
+
 # Windows US-International for Linux
 
-Windows-style **US-International typing for Omarchy**, using Fcitx5 and XKB.
+**Windows-style US-International typing for Omarchy, using Fcitx5 and XKB.**
+
+Accents where you expect them, `'m` and `'s` where you don't, and your Compose shortcuts untouched.
+
+[![checks](https://github.com/caiohenrqq/windows-us-international-for-linux/actions/workflows/checks.yml/badge.svg)](https://github.com/caiohenrqq/windows-us-international-for-linux/actions/workflows/checks.yml)
+[![status](https://img.shields.io/badge/status-experimental-orange)](#requirements)
+[![platform](https://img.shields.io/badge/platform-omarchy-lightgrey)](#requirements)
+[![license](https://img.shields.io/github/license/caiohenrqq/windows-us-international-for-linux)](LICENSE)
+
+</div>
 
 **Experimental:** intended for Omarchy with Lua-based Hyprland configuration and working Fcitx5 integration. Automated checks pass, but the refactored addon still needs a fresh graphical test pass before a stable release. Other distributions and desktop environments are outside the current support scope.
 
